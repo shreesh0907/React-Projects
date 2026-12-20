@@ -1,18 +1,21 @@
-import React from 'react'
-
-function Skills({title, skills, darkMode}) {
+function Skills({ title, skills, darkMode }) {
   return (
-    <>
-        <h2 className={`m-3 text-2xl ${darkMode ? "text-amber-600" : "text-amber-950"}`}><b>{title}</b></h2>
-        <div className='flex justify-between flex-wrap'>
-          {
-            skills.map((skill) => (
-            <span className="bg-blue-400 text-white px-3 py-1 m-1 rounded-full hover:bg-blue-600 cursor-pointer">{skill}</span>
-            ))
-          }      
-        </div>
-    </>
-  )
+    <section className="mt-4" aria-label={title}>
+      <h3 className={`mb-2 text-xl font-bold ${darkMode ? "text-amber-400" : "text-amber-950"}`}>
+        {title}
+      </h3>
+      <ul className="flex flex-wrap gap-2">
+        {skills.map((skill) => (
+          <li
+            key={skill}
+            className="rounded-full bg-blue-600 px-3 py-1 text-white"
+          >
+            {skill}
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
 }
 
-export default Skills
+export default Skills;
