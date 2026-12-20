@@ -1,6 +1,14 @@
+<div align="center">
+
 # React Projects
 
-A collection of React learning projects focused on component composition, state, props, conditional rendering and interactive UI.
+**Small builds. Strong foundations. Learning React by making things.**
+
+<img src="https://img.shields.io/badge/React-111827?style=flat-square&labelColor=1f2937" alt="React"/> <img src="https://img.shields.io/badge/Vite-111827?style=flat-square&labelColor=1f2937" alt="Vite"/> <img src="https://img.shields.io/badge/JavaScript-111827?style=flat-square&labelColor=1f2937" alt="JavaScript"/> <img src="https://img.shields.io/badge/CSS-111827?style=flat-square&labelColor=1f2937" alt="CSS"/>
+
+</div>
+
+---
 
 ## Projects
 
@@ -72,3 +80,4 @@ This repository records smaller React exercises. For larger end-to-end applicati
 ---
 
 Learning by building, one component at a time.
+
